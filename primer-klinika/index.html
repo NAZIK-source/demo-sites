@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Пример сайта для частной клиники</title>
+<meta name="description" content="Пример сайта частной клиники: ЛОР, окулист, оптика. Запись в WhatsApp, цены, врачи, карта. Данные вымышленные.">
+<meta property="og:title" content="Пример сайта для частной клиники">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e8f8a">
 <meta name="claude:search" content="Пример сайта для частной клиники: услуги, врачи, видео, отзывы, вопросы и ответы, запись и контакты. Страница на русском и казахском языках с переключателем. Светлый медицинский дизайн. Все данные вымышленные, это образец для обсуждения.">
 <style>
 :root{--ink:#0f2a3a;--teal:#0e8f8a;--teal-d:#0a6f6b;--bg:#f4f9f9;--card:#fff;--muted:#5b7280;--line:#dbe8ea}
@@ -45,7 +49,7 @@ h2{font-size:28px;letter-spacing:-.4px;margin-bottom:22px}
 .docs{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
 @media(max-width:720px){.docs{grid-template-columns:1fr}}
 .doc{display:flex;gap:16px;align-items:center}
-.ph{width:76px;height:76px;border-radius:50%;background:#dff3f1;display:grid;place-items:center;color:var(--teal);font-size:30px;flex:none}
+.ph{width:76px;height:76px;border-radius:50%;flex:none;overflow:hidden}
 .book{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:14px;grid-template-columns:1fr 1fr;max-width:720px}
 @media(max-width:720px){.book{grid-template-columns:1fr}}
 .book label{font-size:14px;color:var(--muted);display:grid;gap:6px}
@@ -65,7 +69,34 @@ summary{cursor:pointer;font-weight:600}
 details p{margin-top:10px;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);font-size:13px;background:#fff}
 .wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;text-decoration:none;border-radius:999px;padding:13px 20px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+.ill{width:100%;height:auto;display:block}
+.hero-art{background:linear-gradient(145deg,#dff3f1,#fff);border:1px solid var(--line);border-radius:20px;padding:14px}
+.cap{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.steps{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);counter-reset:s}
+@media(max-width:720px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+td,th{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:#eaf5f4;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;font-weight:600}
+tr:last-child td{border-bottom:0}
+.stats{display:flex;gap:10px;align-items:center;grid-column:1/-1;background:#eaf5f4;border-radius:12px;padding:12px 16px;font-size:14px;color:var(--ink)}
+.stats b{font-size:26px;color:var(--teal);min-width:44px}
+.pulse{animation:pl 2.4s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.full{background:#0f2a3a;color:#e4f1f2;border-radius:20px;padding:28px}
+.full h2{color:#fff}
+.full ul{display:grid;gap:10px;grid-template-columns:1fr 1fr;list-style:none}
+@media(max-width:720px){.full ul{grid-template-columns:1fr}}
+.full li:before{content:"✓ ";color:#5fd6cf;font-weight:700}
+.routebtn{margin-top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Клиника Пример","address":{"@type":"PostalAddress","streetAddress":"улица Примерная, 1","addressLocality":"Алматы","addressCountry":"KZ"},"openingHours":"Mo-Sa 09:00-18:00","medicalSpecialty":["Otolaryngologic","Optometric"],"availableLanguage":["ru","kk"]}</script>
 </head>
 <body>
 <div class="demo">ПРИМЕР САЙТА для частной клиники. Название, контакты, цифры и врачи вымышленные.</div>
@@ -88,7 +119,22 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
       <a class="btn" href="#book" data-ru="Записаться на приём" data-kk="Қабылдауға жазылу"></a>
       <a class="btn ghost" href="#services" data-ru="Услуги" data-kk="Қызметтер"></a>
     </div>
-    <ul class="hero-card">
+    <div class="hero-art"><svg class="ill" viewBox="0 0 400 300" role="img" aria-label="Иллюстрация: приём в клинике">
+<rect width="400" height="300" rx="16" fill="#eaf5f4"/>
+<rect x="0" y="230" width="400" height="70" fill="#cfe7e5"/>
+<rect x="30" y="40" width="110" height="80" rx="8" fill="#fff" stroke="#b7d9d6"/>
+<path d="M45 105 L65 75 L82 95 L100 60 L125 105Z" fill="#9fd3cf"/>
+<circle cx="115" cy="62" r="9" fill="#f6d27a"/>
+<rect x="260" y="40" width="110" height="150" rx="8" fill="#fff" stroke="#b7d9d6"/>
+<rect x="274" y="56" width="82" height="9" rx="4" fill="#cfe7e5"/><rect x="274" y="76" width="60" height="9" rx="4" fill="#cfe7e5"/><rect x="274" y="96" width="70" height="9" rx="4" fill="#cfe7e5"/>
+<rect x="274" y="120" width="82" height="52" rx="6" fill="#0e8f8a" opacity=".15"/><path d="M286 160l14-18 12 12 14-22 14 28" stroke="#0e8f8a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="200" width="150" height="14" rx="7" fill="#9fc9c6"/><rect x="80" y="214" width="12" height="40" fill="#9fc9c6"/><rect x="178" y="214" width="12" height="40" fill="#9fc9c6"/>
+<circle cx="135" cy="150" r="26" fill="#f1c9a6"/><path d="M104 150a31 31 0 0 1 62 0z" fill="#3a4f5c"/>
+<rect x="102" y="176" width="66" height="26" rx="12" fill="#fff" stroke="#b7d9d6"/>
+<path d="M135 178v22M127 188h16" stroke="#0e8f8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="125" cy="152" r="2.5" fill="#3a4f5c"/><circle cx="145" cy="152" r="2.5" fill="#3a4f5c"/><path d="M127 162q8 6 16 0" stroke="#3a4f5c" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg><p class="cap" data-ru="Иллюстрация. Здесь будут фото вашей клиники" data-kk="Иллюстрация. Мұнда клиниканың фотолары болады"></p></div>
+    <ul class="hero-card" hidden>
       <li data-ru="Современные приборы" data-kk="Заманауи құрылғылар"></li>
       <li data-ru="Врачи с опытом 10 лет" data-kk="10 жыл тәжірибесі бар мамандар"></li>
       <li data-ru="Быстрый ответ в WhatsApp" data-kk="WhatsApp-та жылдам жауап"></li>
@@ -110,6 +156,19 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
         <span class="tbd" data-ru="Ассортимент и цены уточнить" data-kk="Ассортимент пен бағасы нақтыланады"></span></div>
     </div>
     <p style="margin-top:16px;color:var(--muted)"><span class="tbd" data-ru="Цены: уточнить у клиники" data-kk="Бағалар: клиникадан нақтыланады"></span></p>
+  </section>
+
+
+  <section id="prices">
+    <h2 data-ru="Цены" data-kk="Бағалар"></h2>
+    <table>
+      <tr><th data-ru="Услуга" data-kk="Қызмет"></th><th data-ru="Цена" data-kk="Бағасы"></th></tr>
+      <tr><td data-ru="Приём ЛОР-врача" data-kk="ЛОР дәрігерінің қабылдауы"></td><td>X 000 ₸</td></tr>
+      <tr><td data-ru="Приём окулиста" data-kk="Көз дәрігерінің қабылдауы"></td><td>X 000 ₸</td></tr>
+      <tr><td data-ru="Проверка зрения и подбор очков" data-kk="Көру тексеруі және көзілдірік таңдау"></td><td>X 000 ₸</td></tr>
+      <tr><td data-ru="Диагностика (эндоскопия)" data-kk="Диагностика (эндоскопия)"></td><td>X 000 ₸</td></tr>
+    </table>
+    <p style="margin-top:12px"><span class="tbd" data-ru="Пример: цены вписывает клиника, меняются в пару кликов" data-kk="Мысал: бағаларды клиника жазады, бірнеше басумен өзгереді"></span></p>
   </section>
 
   <section id="video">
@@ -145,14 +204,24 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
     <p style="margin-top:8px"><span class="tbd" data-ru="В полной версии у каждой услуги своя страница с вопросами врача: так сайт попадает в Google" data-kk="Толық нұсқада әр қызметтің дәрігер сұрақтары бар жеке беті болады: сайт Google-да көрінеді"></span></p>
   </section>
 
+
+  <section id="how">
+    <h2 data-ru="Как проходит приём" data-kk="Қабылдау қалай өтеді"></h2>
+    <div class="steps">
+      <div class="step"><h3 data-ru="Записываетесь" data-kk="Жазыласыз"></h3><p data-ru="Выбираете услугу и пишете в WhatsApp. Администратор отвечает быстро." data-kk="Қызметті таңдап, WhatsApp-қа жазасыз. Әкімші жылдам жауап береді."></p></div>
+      <div class="step"><h3 data-ru="Приходите на приём" data-kk="Қабылдауға келесіз"></h3><p data-ru="Осмотр и диагностика на современном оборудовании." data-kk="Заманауи құрылғыларда тексеру және диагностика."></p></div>
+      <div class="step"><h3 data-ru="Получаете план лечения" data-kk="Емдеу жоспарын аласыз"></h3><p data-ru="Врач объясняет диагноз и назначает лечение. Очки можно подобрать сразу в оптике." data-kk="Дәрігер диагнозды түсіндіріп, ем тағайындайды. Көзілдіріктерді оптикада бірден таңдауға болады."></p></div>
+    </div>
+  </section>
+
   <section id="doctors">
     <h2 data-ru="Врачи" data-kk="Дәрігерлер"></h2>
     <div class="docs">
-      <div class="card doc"><div class="ph">👤</div><div>
+      <div class="card doc"><div class="ph"><svg viewBox="0 0 80 80" width="76" height="76" role="img" aria-label="Врач"><circle cx="40" cy="40" r="40" fill="#dff3f1"/><circle cx="40" cy="31" r="13" fill="#f1c9a6"/><path d="M14 74c2-20 14-27 26-27s24 7 26 27z" fill="#fff" stroke="#b7d9d6"/><path d="M40 52v14M33 59h14" stroke="#0e8f8a" stroke-width="3" stroke-linecap="round"/><path d="M27 28a13 13 0 0 1 26 0z" fill="#3a4f5c"/></svg></div><div>
         <h3 data-ru="Имя Фамилия" data-kk="Аты-жөні"></h3>
         <p data-ru="ЛОР-врач, опыт 10 лет" data-kk="ЛОР дәрігері, 10 жыл тәжірибе"></p>
         <span class="tbd" data-ru="Фото врача" data-kk="Дәрігер фотосы"></span></div></div>
-      <div class="card doc"><div class="ph">👤</div><div>
+      <div class="card doc"><div class="ph"><svg viewBox="0 0 80 80" width="76" height="76" role="img" aria-label="Врач"><circle cx="40" cy="40" r="40" fill="#dff3f1"/><circle cx="40" cy="31" r="13" fill="#f1c9a6"/><path d="M14 74c2-20 14-27 26-27s24 7 26 27z" fill="#fff" stroke="#b7d9d6"/><path d="M40 52v14M33 59h14" stroke="#0a6f6b" stroke-width="3" stroke-linecap="round"/><path d="M27 28a13 13 0 0 1 26 0z" fill="#3a4f5c"/></svg></div><div>
         <h3 data-ru="Офтальмолог" data-kk="Офтальмолог"></h3>
         <p data-ru="Имя и опыт уточнить" data-kk="Аты мен тәжірибесі нақтыланады"></p></div></div>
     </div>
@@ -166,6 +235,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
         <select id="s"><option data-ru="ЛОР" data-kk="ЛОР"></option><option data-ru="Окулист" data-kk="Көз дәрігері"></option><option data-ru="Оптика" data-kk="Оптика"></option></select></label>
       <button class="btn" type="submit" data-ru="Записаться в WhatsApp" data-kk="WhatsApp арқылы жазылу"></button>
       <p id="note" style="grid-column:1/-1;color:#0a6f6b"></p>
+      <div class="stats"><b id="cnt">37</b><span data-ru="заявок с сайта за этот месяц (пример отчёта для клиники)" data-kk="осы айда сайттан түскен өтінімдер (клиникаға есеп мысалы)"></span></div>
     </form>
   </section>
 
@@ -178,7 +248,25 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
         <p><b>WhatsApp</b><br>+7 7XX XXX XX XX</p><br>
         <p><b>Instagram</b><br>@your_clinic</p>
       </div>
-      <div class="map" data-ru="Здесь будет карта 2ГИС / Google Maps" data-kk="Мұнда 2ГИС / Google Maps картасы болады"></div>
+      <div class="map"><div>
+        <svg class="ill" viewBox="0 0 300 150" style="max-width:300px" role="img" aria-label="Схема карты"><rect width="300" height="150" rx="10" fill="#e6efef"/><path d="M0 100h300M0 50h300M90 0v150M210 0v150" stroke="#fff" stroke-width="10"/><path d="M150 40a14 14 0 0 1 14 14c0 12-14 28-14 28s-14-16-14-28a14 14 0 0 1 14-14z" fill="#e5484d"/><circle cx="150" cy="54" r="5" fill="#fff"/></svg>
+        <p class="cap" data-ru="Здесь будет карта 2ГИС / Google Maps" data-kk="Мұнда 2ГИС / Google Maps картасы болады"></p>
+        <a class="btn routebtn" href="#contacts" id="route" data-ru="Построить маршрут" data-kk="Маршрут құру"></a>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="full">
+    <div class="full">
+      <h2 data-ru="Что вы получаете в полной версии" data-kk="Толық нұсқада не аласыз"></h2>
+      <ul>
+        <li data-ru="Ваши фото, врачи и видео" data-kk="Өз фотоларыңыз, дәрігерлер және бейнелер"></li>
+        <li data-ru="Быстрая загрузка на телефоне" data-kk="Телефонда жылдам жүктелу"></li>
+        <li data-ru="Настройка под поиск Google и 2ГИС" data-kk="Google және 2ГИС іздеуіне бапталады"></li>
+        <li data-ru="Запись в WhatsApp одной кнопкой" data-kk="Бір түймемен WhatsApp-қа жазылу"></li>
+        <li data-ru="Счётчик заявок: видно, сколько пациентов пришло с сайта" data-kk="Өтінім санағышы: сайттан қанша науқас келгені көрінеді"></li>
+        <li data-ru="Свой домен и ежемесячная поддержка" data-kk="Өз доменіңіз және ай сайынғы қолдау"></li>
+      </ul>
     </div>
   </section>
 </main>
@@ -188,7 +276,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);f
   <p><span data-ru="Лицензия: " data-kk="Лицензия: "></span><span class="tbd" data-ru="номер уточнить" data-kk="нөмірі нақтыланады"></span></p>
 </div></footer>
 
-<a class="wa" id="wa" href="#book">WhatsApp</a>
+<a class="wa pulse" id="wa" href="#book">WhatsApp</a>
 
 <script>
 var lang="ru";
@@ -200,9 +288,11 @@ function setLang(l){
 }
 document.getElementById("bru").onclick=function(){setLang("ru")};
 document.getElementById("bkk").onclick=function(){setLang("kk")};
+document.getElementById("route").onclick=function(e){e.preventDefault();this.textContent=lang==="kk"?"Демо: мұнда 2ГИС маршруты ашылады":"Демо: здесь откроется маршрут в 2ГИС"};
 document.getElementById("f").onsubmit=function(e){
   e.preventDefault();
   var m=document.getElementById("note");
+  var c=document.getElementById("cnt");c.textContent=(+c.textContent)+1;
   m.textContent=lang==="kk"?"Демо: нақты сайтта клиниканың WhatsApp-ы дайын хабарламамен ашылады.":"Демо: на рабочем сайте здесь откроется WhatsApp клиники с готовым сообщением.";
 };
 setLang("ru");
