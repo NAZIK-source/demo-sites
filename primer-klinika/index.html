@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пример сайта для частной клиники</title>
+<meta name="claude:search" content="Пример сайта для частной клиники: услуги, врачи, видео, отзывы, вопросы и ответы, запись и контакты. Страница на русском и казахском языках с переключателем. Светлый медицинский дизайн. Все данные вымышленные, это образец для обсуждения.">
+<style>
+:root{--ink:#0f2a3a;--teal:#0e8f8a;--teal-d:#0a6f6b;--bg:#f4f9f9;--card:#fff;--muted:#5b7280;--line:#dbe8ea}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.demo{background:#fff3cd;color:#664d03;font-size:13px;text-align:center;padding:8px 12px;border-bottom:1px solid #ecd9a0}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:12px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.3px}
+.logo span{color:var(--teal)}
+nav{display:flex;gap:18px;font-size:15px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--teal)}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{border:0;background:#fff;padding:6px 10px;font-size:13px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--teal);color:#fff}
+@media(max-width:720px){nav{display:none}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.hero{padding:56px 0 48px;display:grid;gap:28px;grid-template-columns:1.2fr .8fr;align-items:center}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:36px 0}}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;letter-spacing:-.8px}
+.hero p{margin:16px 0 24px;color:var(--muted);font-size:18px}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;border:0;border-radius:10px;padding:13px 22px;font-size:16px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--teal-d)}
+.btn.ghost{background:#fff;color:var(--teal);border:1.5px solid var(--teal);margin-left:8px}
+.hero-card{background:linear-gradient(145deg,#dff3f1,#fff);border:1px solid var(--line);border-radius:20px;padding:26px}
+.hero-card li{list-style:none;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hero-card li:last-child{border:0}
+.hero-card li:before{content:"✓ ";color:var(--teal);font-weight:700}
+section{padding:44px 0}
+h2{font-size:28px;letter-spacing:-.4px;margin-bottom:22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin-bottom:8px;font-size:19px}
+.card p{color:var(--muted);font-size:15px}
+.tbd{display:inline-block;margin-top:10px;font-size:12px;background:#fff3cd;color:#664d03;border-radius:6px;padding:2px 8px}
+.docs{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media(max-width:720px){.docs{grid-template-columns:1fr}}
+.doc{display:flex;gap:16px;align-items:center}
+.ph{width:76px;height:76px;border-radius:50%;background:#dff3f1;display:grid;place-items:center;color:var(--teal);font-size:30px;flex:none}
+.book{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:14px;grid-template-columns:1fr 1fr;max-width:720px}
+@media(max-width:720px){.book{grid-template-columns:1fr}}
+.book label{font-size:14px;color:var(--muted);display:grid;gap:6px}
+.book input,.book select{padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit}
+.book .btn{grid-column:1/-1;text-align:center}
+.contacts{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media(max-width:720px){.contacts{grid-template-columns:1fr}}
+.map{background:#e6efef;border:1px dashed #b7cdd0;border-radius:16px;min-height:200px;display:grid;place-items:center;color:var(--muted);padding:16px;text-align:center}
+.stat h3{font-size:30px;color:var(--teal);margin-bottom:2px}
+.quote{font-style:italic}
+.vids{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:720px){.vids{grid-template-columns:1fr}}
+.vid{background:#0f2a3a;color:#cfe3e6;border-radius:16px;aspect-ratio:9/12;display:grid;place-items:center;text-align:center;padding:18px;font-size:14px}
+.vid b{display:block;font-size:34px;margin-bottom:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:10px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:26px 0 90px;color:var(--muted);font-size:13px;background:#fff}
+.wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;text-decoration:none;border-radius:999px;padding:13px 20px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+</style>
+</head>
+<body>
+<div class="demo">ПРИМЕР САЙТА для частной клиники. Название, контакты, цифры и врачи вымышленные.</div>
+<header><div class="bar">
+  <div class="logo">Клиника <span>Пример</span></div>
+  <nav>
+    <a href="#services" data-ru="Услуги" data-kk="Қызметтер"></a>
+    <a href="#doctors" data-ru="Врачи" data-kk="Дәрігерлер"></a>
+    <a href="#book" data-ru="Запись" data-kk="Жазылу"></a>
+    <a href="#contacts" data-ru="Контакты" data-kk="Байланыс"></a>
+  </nav>
+  <div class="lang"><button id="bru" class="on">RU</button><button id="bkk">ҚАЗ</button></div>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1 data-ru="Клиника ЛОР, окулиста и оптики в Алматы" data-kk="Алматыдағы ЛОР, көз дәрігері және оптика клиникасы"></h1>
+      <p data-ru="Современное оборудование, врачи с опытом, запись за минуту в WhatsApp." data-kk="Заманауи құрылғылар, тәжірибелі мамандар, WhatsApp арқылы бір минутта жазылыңыз."></p>
+      <a class="btn" href="#book" data-ru="Записаться на приём" data-kk="Қабылдауға жазылу"></a>
+      <a class="btn ghost" href="#services" data-ru="Услуги" data-kk="Қызметтер"></a>
+    </div>
+    <ul class="hero-card">
+      <li data-ru="Современные приборы" data-kk="Заманауи құрылғылар"></li>
+      <li data-ru="Врачи с опытом 10 лет" data-kk="10 жыл тәжірибесі бар мамандар"></li>
+      <li data-ru="Быстрый ответ в WhatsApp" data-kk="WhatsApp-та жылдам жауап"></li>
+      <li data-ru="Очки и линзы в оптике" data-kk="Оптикада көзілдіріктер мен линзалар"></li>
+    </ul>
+  </div>
+
+  <section id="services">
+    <h2 data-ru="Услуги" data-kk="Қызметтер"></h2>
+    <div class="grid">
+      <div class="card"><h3 data-ru="ЛОР" data-kk="ЛОР"></h3>
+        <p data-ru="Приём ЛОР-врача: тонзиллит, аденоиды, искривление перегородки." data-kk="ЛОР дәрігерінің қабылдауы: тонзиллит, аденоид, мұрын қалқасының қисаюы."></p>
+        <span class="tbd" data-ru="Полный список уточнить" data-kk="Толық тізімі нақтыланады"></span></div>
+      <div class="card"><h3 data-ru="Окулист" data-kk="Көз дәрігері"></h3>
+        <p data-ru="Приём офтальмолога для взрослых и детей, подбор очков." data-kk="Ересектер мен балаларға офтальмолог қабылдауы, көзілдірік таңдау."></p>
+        <span class="tbd" data-ru="Полный список уточнить" data-kk="Толық тізімі нақтыланады"></span></div>
+      <div class="card"><h3 data-ru="Оптика" data-kk="Оптика"></h3>
+        <p data-ru="Очки и линзы, подбор оправ." data-kk="Көзілдіріктер мен линзалар, жақтау таңдау."></p>
+        <span class="tbd" data-ru="Ассортимент и цены уточнить" data-kk="Ассортимент пен бағасы нақтыланады"></span></div>
+    </div>
+    <p style="margin-top:16px;color:var(--muted)"><span class="tbd" data-ru="Цены: уточнить у клиники" data-kk="Бағалар: клиникадан нақтыланады"></span></p>
+  </section>
+
+  <section id="video">
+    <h2 data-ru="Врач рассказывает" data-kk="Дәрігер айтады"></h2>
+    <div class="vids">
+      <div class="vid"><div><b>▶</b><span data-ru="Видео врача: про аденоиды" data-kk="Дәрігер бейнесі: аденоид туралы"></span></div></div>
+      <div class="vid"><div><b>▶</b><span data-ru="Видео врача: про тонзиллит" data-kk="Дәрігер бейнесі: тонзиллит туралы"></span></div></div>
+      <div class="vid"><div><b>▶</b><span data-ru="Видео офтальмолога для родителей" data-kk="Ата-аналарға офтальмолог бейнесі"></span></div></div>
+    </div>
+    <p style="margin-top:12px"><span class="tbd" data-ru="Здесь будут ролики врача из Instagram клиники" data-kk="Мұнда клиниканың Instagram-нан дәрігер бейнелері болады"></span></p>
+  </section>
+
+  <section id="trust">
+    <h2 data-ru="Нам доверяют" data-kk="Бізге сенеді"></h2>
+    <div class="grid">
+      <div class="card stat"><h3>XX тыс.</h3><p data-ru="подписчиков в блоге врача (пример)" data-kk="дәрігер блогындағы жазылушылар (мысал)"></p></div>
+      <div class="card stat"><h3>X тыс.</h3><p data-ru="подписчиков клиники в Instagram (пример)" data-kk="клиниканың Instagram-дағы жазылушылары (мысал)"></p></div>
+      <div class="card stat"><h3>10</h3><p data-ru="лет опыта в ЛОР-практике" data-kk="жыл ЛОР практикасындағы тәжірибе"></p></div>
+    </div>
+    <div class="grid" style="margin-top:16px">
+      <div class="card"><p class="quote" data-ru="«Здесь будет реальный отзыв пациента»" data-kk="«Мұнда науқастың нақты пікірі болады»"></p><span class="tbd" data-ru="Отзывы из Instagram, с согласия авторов" data-kk="Instagram пікірлері, авторлардың келісімімен"></span></div>
+      <div class="card"><p class="quote" data-ru="«Здесь будет реальный отзыв пациента»" data-kk="«Мұнда науқастың нақты пікірі болады»"></p></div>
+      <div class="card"><p data-ru="Сертификаты врачей и лицензия клиники" data-kk="Дәрігерлердің сертификаттары және клиника лицензиясы"></p><span class="tbd" data-ru="Документы запросить у клиники" data-kk="Құжаттарды клиникадан сұрау"></span></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2 data-ru="Частые вопросы" data-kk="Жиі қойылатын сұрақтар"></h2>
+    <details><summary data-ru="Как записаться на приём?" data-kk="Қабылдауға қалай жазылуға болады?"></summary><p data-ru="Нажмите «Записаться»: откроется WhatsApp клиники." data-kk="«Жазылу» түймесін басыңыз: клиниканың WhatsApp-ы ашылады."></p></details>
+    <details><summary data-ru="Где находится клиника?" data-kk="Клиника қайда орналасқан?"></summary><p data-ru="Алматы, улица Примерная, 1." data-kk="Алматы, Мысал көшесі, 1."></p></details>
+    <details><summary data-ru="Принимаете ли вы детей?" data-kk="Балаларды қабылдайсыздар ма?"></summary><p data-ru="Ответ уточнить у клиники." data-kk="Жауабы клиникадан нақтыланады."></p></details>
+    <details><summary data-ru="Сколько стоит приём?" data-kk="Қабылдау қанша тұрады?"></summary><p data-ru="Ответ уточнить у клиники." data-kk="Жауабы клиникадан нақтыланады."></p></details>
+    <p style="margin-top:8px"><span class="tbd" data-ru="В полной версии у каждой услуги своя страница с вопросами врача: так сайт попадает в Google" data-kk="Толық нұсқада әр қызметтің дәрігер сұрақтары бар жеке беті болады: сайт Google-да көрінеді"></span></p>
+  </section>
+
+  <section id="doctors">
+    <h2 data-ru="Врачи" data-kk="Дәрігерлер"></h2>
+    <div class="docs">
+      <div class="card doc"><div class="ph">👤</div><div>
+        <h3 data-ru="Имя Фамилия" data-kk="Аты-жөні"></h3>
+        <p data-ru="ЛОР-врач, опыт 10 лет" data-kk="ЛОР дәрігері, 10 жыл тәжірибе"></p>
+        <span class="tbd" data-ru="Фото врача" data-kk="Дәрігер фотосы"></span></div></div>
+      <div class="card doc"><div class="ph">👤</div><div>
+        <h3 data-ru="Офтальмолог" data-kk="Офтальмолог"></h3>
+        <p data-ru="Имя и опыт уточнить" data-kk="Аты мен тәжірибесі нақтыланады"></p></div></div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2 data-ru="Запись на приём" data-kk="Қабылдауға жазылу"></h2>
+    <form class="book" id="f">
+      <label><span data-ru="Ваше имя" data-kk="Атыңыз"></span><input id="n" required></label>
+      <label><span data-ru="Услуга" data-kk="Қызмет"></span>
+        <select id="s"><option data-ru="ЛОР" data-kk="ЛОР"></option><option data-ru="Окулист" data-kk="Көз дәрігері"></option><option data-ru="Оптика" data-kk="Оптика"></option></select></label>
+      <button class="btn" type="submit" data-ru="Записаться в WhatsApp" data-kk="WhatsApp арқылы жазылу"></button>
+      <p id="note" style="grid-column:1/-1;color:#0a6f6b"></p>
+    </form>
+  </section>
+
+  <section id="contacts">
+    <h2 data-ru="Контакты" data-kk="Байланыс"></h2>
+    <div class="contacts">
+      <div class="card">
+        <p><b data-ru="Адрес" data-kk="Мекенжайы"></b><br>Алматы, улица Примерная, 1</p><br>
+        <p><b data-ru="Часы работы" data-kk="Жұмыс уақыты"></b><br>09:00 – 18:00 <span class="tbd" data-ru="дни уточнить" data-kk="күндері нақтыланады"></span></p><br>
+        <p><b>WhatsApp</b><br>+7 7XX XXX XX XX</p><br>
+        <p><b>Instagram</b><br>@your_clinic</p>
+      </div>
+      <div class="map" data-ru="Здесь будет карта 2ГИС / Google Maps" data-kk="Мұнда 2ГИС / Google Maps картасы болады"></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p data-ru="Имеются противопоказания. Необходима консультация специалиста." data-kk="Қарсы көрсетілімдер бар. Маманның кеңесі қажет."></p>
+  <p><span data-ru="Лицензия: " data-kk="Лицензия: "></span><span class="tbd" data-ru="номер уточнить" data-kk="нөмірі нақтыланады"></span></p>
+</div></footer>
+
+<a class="wa" id="wa" href="#book">WhatsApp</a>
+
+<script>
+var lang="ru";
+function setLang(l){
+  lang=l;document.documentElement.lang=l==="kk"?"kk":"ru";
+  document.querySelectorAll("[data-ru]").forEach(function(e){e.textContent=e.getAttribute("data-"+l)});
+  document.getElementById("bru").className=l==="ru"?"on":"";
+  document.getElementById("bkk").className=l==="kk"?"on":"";
+}
+document.getElementById("bru").onclick=function(){setLang("ru")};
+document.getElementById("bkk").onclick=function(){setLang("kk")};
+document.getElementById("f").onsubmit=function(e){
+  e.preventDefault();
+  var m=document.getElementById("note");
+  m.textContent=lang==="kk"?"Демо: нақты сайтта клиниканың WhatsApp-ы дайын хабарламамен ашылады.":"Демо: на рабочем сайте здесь откроется WhatsApp клиники с готовым сообщением.";
+};
+setLang("ru");
+</script>
+</body>
+</html>
