@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADAM — мужские костюмы, пиджаки, обувь | Алматы</title>
+<meta name="claude:search" content="Демо-сайт мужского бутика: тёмная элегантная одностраничная витрина с категориями костюмов, пиджаков, рубашек и обуви. Есть форма подбора образа, которая отправляет ответы в WhatsApp, и блок контактов. Похоже на лендинг магазина мужской одежды.">
+
+<meta name="description" content="Бутик ADAM в Алматы: мужские костюмы, пиджаки, рубашки и обувь. Профессиональный подбор образа. ТРЦ Atakent Mall.">
+<meta property="og:title" content="ADAM — костюмы, в которых хочется побеждать">
+<meta property="og:description" content="Мужские костюмы, пиджаки, рубашки, обувь. Подбор образа. Алматы.">
+<style>
+:root{--bg:#0d0d0f;--bg2:#141417;--card:#1a1a1e;--gold:#c9a45c;--gold2:#e3c98c;--txt:#f2efe9;--mut:#9a968e;--line:#2a2a2f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--gold);color:#111;text-align:center;font:600 12px/1 system-ui,sans-serif;padding:8px 10px;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:20;background:rgba(13,13,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:26px;letter-spacing:.35em;color:var(--gold2)}
+.nav ul{display:flex;gap:26px;list-style:none;font:14px system-ui,sans-serif;color:var(--mut)}
+.nav ul a:hover{color:var(--gold2)}
+.btn{display:inline-block;font:600 14px system-ui,sans-serif;padding:13px 26px;border-radius:2px;border:1px solid var(--gold);background:var(--gold);color:#111;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--gold2)}
+.btn.ghost:hover{background:var(--gold);color:#111}
+.hero{padding:96px 0 84px;background:radial-gradient(900px 400px at 75% 20%,rgba(201,164,92,.16),transparent 60%),var(--bg)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{font:12px system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.1;margin:16px 0 20px;font-weight:400}
+h1 em{color:var(--gold2)}
+.lead{color:var(--mut);font:17px/1.7 system-ui,sans-serif;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:flex;gap:34px;margin-top:44px;font-family:system-ui,sans-serif}
+.stats b{display:block;font:400 28px Georgia,serif;color:var(--gold2)}
+.stats span{font-size:12px;color:var(--mut)}
+.suit{aspect-ratio:3/4;border:1px solid var(--line);border-radius:4px;background:linear-gradient(160deg,#1c1c22,#0f0f12);position:relative;overflow:hidden}
+.suit svg{position:absolute;inset:0;width:100%;height:100%}
+section{padding:80px 0}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:400;margin:10px 0 12px}
+.sub{color:var(--mut);font:16px system-ui,sans-serif;max-width:560px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.25s}
+.cat:hover{transform:translateY(-4px);border-color:var(--gold)}
+.cat .img{height:200px;display:grid;place-items:center;font-size:54px}
+.cat:nth-child(1) .img{background:linear-gradient(135deg,#1d2a44,#0e1424)}
+.cat:nth-child(2) .img{background:linear-gradient(135deg,#4a2b2b,#1b1111)}
+.cat:nth-child(3) .img{background:linear-gradient(135deg,#2c3340,#14171d)}
+.cat:nth-child(4) .img{background:linear-gradient(135deg,#3a2f22,#17120c)}
+.cat .body{padding:18px}
+.cat h3{font-weight:400;font-size:20px}
+.cat p{font:13px/1.5 system-ui,sans-serif;color:var(--mut);margin:6px 0 14px}
+.cat a{font:600 13px system-ui,sans-serif;color:var(--gold2)}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.feat div{padding:26px;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.feat i{font-style:normal;color:var(--gold);font-size:13px;font-family:system-ui,sans-serif;letter-spacing:.2em}
+.feat h3{font-weight:400;font-size:20px;margin:8px 0}
+.feat p{font:14px/1.6 system-ui,sans-serif;color:var(--mut)}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:4px;font-family:system-ui,sans-serif}
+label{display:block;font-size:12px;color:var(--mut);margin:14px 0 6px;letter-spacing:.06em}
+label:first-child{margin-top:0}
+select,input{width:100%;background:#0f0f12;border:1px solid var(--line);color:var(--txt);padding:12px;border-radius:2px;font-size:15px}
+select:focus,input:focus{outline:none;border-color:var(--gold)}
+form .btn{width:100%;margin-top:20px}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.loc{padding:18px 0;border-bottom:1px solid var(--line);font-family:system-ui,sans-serif}
+.loc b{display:block;font:400 20px Georgia,serif;color:var(--gold2)}
+.loc span{font-size:14px;color:var(--mut)}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mut);font:13px system-ui,sans-serif}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25d366;color:#fff;font:600 14px system-ui,sans-serif;padding:13px 20px;border-radius:40px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media(max-width:860px){.nav ul{display:none}.hero .grid,.pick,.contacts{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.suit{max-width:340px}}
+@media(max-width:480px){.cats{grid-template-columns:1fr}.stats{gap:20px}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--gold2);width:42px;height:42px;font-size:20px;border-radius:2px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px;font-family:system-ui,sans-serif}
+.tab{background:transparent;border:1px solid var(--line);color:var(--mut);padding:9px 18px;border-radius:30px;font-size:14px;cursor:pointer}
+.tab.on,.tab:hover{border-color:var(--gold);color:var(--gold2)}
+.prods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.25s}
+.prod:hover{border-color:var(--gold);transform:translateY(-4px)}
+.prod .ph{height:210px;display:grid;place-items:center}
+.prod svg{width:120px;height:120px}
+.prod .b{padding:16px}
+.prod h3{font-weight:400;font-size:17px}
+.prod small{display:block;font:12px system-ui,sans-serif;color:var(--mut);margin:4px 0 12px}
+.prod a{font:600 13px system-ui,sans-serif;color:var(--gold2);cursor:pointer}
+.prod.hide{display:none}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.steps div{padding:24px;border-top:2px solid var(--gold);background:var(--card);counter-increment:s}
+.steps div:before{content:"0" counter(s);font:400 30px Georgia,serif;color:var(--gold2)}
+.steps h3{font-weight:400;font-size:18px;margin:8px 0 6px}
+.steps p{font:14px/1.6 system-ui,sans-serif;color:var(--mut)}
+details{border-bottom:1px solid var(--line);padding:18px 0;font-family:system-ui,sans-serif}
+summary{cursor:pointer;font:400 19px Georgia,serif;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary:after{content:"+";color:var(--gold)}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:10px;font-size:15px}
+.bar{display:none}
+@media(max-width:860px){.burger{display:block}.nav ul.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line);gap:16px}.prods,.steps{grid-template-columns:1fr 1fr}.wa{display:none}.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#25d366;color:#fff;justify-content:center;padding:15px;font:600 15px system-ui,sans-serif}body{padding-bottom:50px}}
+@media(max-width:480px){.prods,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">ДЕМО-ВЕРСИЯ САЙТА · макет для обсуждения</div>
+<header><div class="wrap nav">
+  <a href="#" class="logo">ADAM</a>
+  <ul><li><a href="#catalog">Каталог</a></li><li><a href="#why">О бутике</a></li><li><a href="#pick">Подбор образа</a></li><li><a href="#faq">Вопросы</a></li><li><a href="#contacts">Контакты</a></li></ul>
+  <a class="btn ghost sans" href="https://wa.me/77017144879" target="_blank" rel="noopener">WhatsApp</a>
+  <button class="burger" aria-label="Меню" id="bg">☰</button>
+</div></header>
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <div class="eyebrow">Мужской бутик · Алматы</div>
+    <h1>Костюмы, в которых хочется <em>побеждать</em></h1>
+    <p class="lead">Мужские костюмы, пиджаки, рубашки и обувь. Профессиональный подбор образа — от свадьбы до переговоров.</p>
+    <div class="cta">
+      <a class="btn" href="#pick">Подобрать образ</a>
+      <a class="btn ghost" href="#catalog">Смотреть каталог</a>
+    </div>
+    <div class="stats"><div><b>9 800+</b><span>подписчиков в Instagram</span></div><div><b>1 500+</b><span>публикаций в каталоге</span></div></div>
+  </div>
+  <div class="suit" aria-hidden="true">
+    <svg viewBox="0 0 300 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a3350"/><stop offset="1" stop-color="#0f1322"/></linearGradient></defs>
+      <path d="M95 60 L150 40 L205 60 L240 110 L225 380 L75 380 L60 110 Z" fill="url(#g)" stroke="#c9a45c" stroke-opacity=".35"/>
+      <path d="M118 56 L150 200 L182 56 L150 46 Z" fill="#f2efe9"/>
+      <path d="M150 74 L162 96 L150 190 L138 96 Z" fill="#c9a45c"/>
+      <path d="M95 60 L150 200 L128 380 M205 60 L150 200 L172 380" stroke="#c9a45c" stroke-opacity=".25" fill="none"/>
+      <circle cx="150" cy="250" r="3" fill="#c9a45c"/><circle cx="150" cy="290" r="3" fill="#c9a45c"/></svg>
+  </div>
+</div></section>
+
+<section id="catalog"><div class="wrap">
+  <div class="eyebrow">Каталог</div><h2 class="reveal">Что у нас есть</h2>
+  <p class="sub">Примеры моделей. В полной версии — реальные фото, размеры и наличие.</p>
+  <div class="tabs" id="tabs"><button class="tab on" data-f="all">Все</button><button class="tab" data-f="Костюмы">Костюмы</button><button class="tab" data-f="Пиджаки">Пиджаки</button><button class="tab" data-f="Рубашки">Рубашки</button><button class="tab" data-f="Обувь">Обувь</button></div>
+  <div class="prods"><div class="prod" data-c="Костюмы"><div class="ph" style="background:linear-gradient(135deg,#1b2238,#0d1120)"><svg style="color:#2a3a66"><use href="#jk"/></svg></div><div class="b"><h3>Костюм-тройка, тёмно-синий</h3><small>Классика · свадьба, офис</small><a data-q="Костюм-тройка, тёмно-синий">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Костюмы"><div class="ph" style="background:linear-gradient(135deg,#25262b,#111214)"><svg style="color:#4a4d55"><use href="#jk"/></svg></div><div class="b"><h3>Костюм-двойка, графит</h3><small>Деловой · на каждый день</small><a data-q="Костюм-двойка, графит">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Костюмы"><div class="ph" style="background:linear-gradient(135deg,#2a2a30,#0e0e10)"><svg style="color:#16161a"><use href="#jk"/></svg></div><div class="b"><h3>Костюм, чёрный</h3><small>Вечерний · торжество</small><a data-q="Костюм, чёрный">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Пиджаки"><div class="ph" style="background:linear-gradient(135deg,#3a2220,#160d0c)"><svg style="color:#9a4e44"><use href="#jk"/></svg></div><div class="b"><h3>Пиджак двубортный, терракот</h3><small>Яркий акцент образа</small><a data-q="Пиджак двубортный, терракот">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Пиджаки"><div class="ph" style="background:linear-gradient(135deg,#2a2d33,#121316)"><svg style="color:#6c717c"><use href="#jk"/></svg></div><div class="b"><h3>Пиджак в клетку, серый</h3><small>Smart casual</small><a data-q="Пиджак в клетку, серый">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Рубашки"><div class="ph" style="background:linear-gradient(135deg,#2c3340,#14171d)"><svg style="color:#e9e6df"><use href="#sh"/></svg></div><div class="b"><h3>Рубашка белая классическая</h3><small>Под костюм</small><a data-q="Рубашка белая классическая">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Рубашки"><div class="ph" style="background:linear-gradient(135deg,#22303f,#10161d)"><svg style="color:#8fb0d6"><use href="#sh"/></svg></div><div class="b"><h3>Рубашка голубая</h3><small>Офис · повседневно</small><a data-q="Рубашка голубая">Узнать цену и размеры →</a></div></div><div class="prod" data-c="Обувь"><div class="ph" style="background:linear-gradient(135deg,#3a2f22,#17120c)"><svg style="color:#1b1b1f"><use href="#sw"/></svg></div><div class="b"><h3>Туфли классические, чёрные</h3><small>Под деловой костюм</small><a data-q="Туфли классические, чёрные">Узнать цену и размеры →</a></div></div></div>
+</div></section>
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Как это работает</div><h2 class="reveal">Четыре шага до готового образа</h2>
+  <div class="steps reveal"><div><h3>Напишите нам</h3><p>В WhatsApp или через форму ниже.</p></div><div><h3>Подберём варианты</h3><p>Предложим костюмы под ваш повод и бюджет.</p></div><div><h3>Примерка</h3><p>Приходите в бутик в Atakent Mall.</p></div><div><h3>Готово</h3><p>Уходите в образе, в котором хочется побеждать.</p></div></div>
+</div></section>
+<section id="why" class="alt"><div class="wrap">
+  <div class="eyebrow">О бутике</div><h2>Почему выбирают ADAM</h2>
+  <div class="feat">
+    <div><i>01</i><h3>Подбор образа</h3><p>Поможем собрать комплект целиком: костюм, рубашка, галстук, обувь.</p></div>
+    <div><i>02</i><h3>Большой выбор</h3><p>Сотни моделей разных цветов и фасонов — от классики до современных кроев.</p></div>
+    <div><i>03</i><h3>Удобно связаться</h3><p>Напишите в WhatsApp — ответим, подскажем размер и наличие.</p></div>
+  </div>
+</div></section>
+
+<section id="pick"><div class="wrap pick">
+  <div>
+    <div class="eyebrow">Подбор образа онлайн</div><h2>Ответьте на 3 вопроса</h2>
+    <p class="sub">Мы получим ваши ответы в WhatsApp и сразу предложим варианты. Без звонков и ожидания.</p>
+  </div>
+  <form id="f">
+    <label>Повод</label>
+    <select id="o"><option>Свадьба / торжество</option><option>Работа / переговоры</option><option>Выпускной</option><option>На каждый день</option></select>
+    <label>Что нужно</label>
+    <select id="w"><option>Костюм-тройка</option><option>Костюм-двойка</option><option>Пиджак</option><option>Полный образ (с рубашкой и обувью)</option></select>
+    <label>Ваше имя</label>
+    <input id="n" placeholder="Например, Данияр" required>
+    <button class="btn" type="submit">Отправить в WhatsApp</button>
+  </form>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="eyebrow">Вопросы</div><h2 class="reveal">Частые вопросы</h2>
+  <div style="margin-top:24px;max-width:760px">
+  <details><summary>Можно ли примерить перед покупкой?</summary><p>Да, приходите в бутик в ТРЦ Atakent Mall. Напишите заранее в WhatsApp, подготовим варианты.</p></details>
+  <details><summary>Вы помогаете подобрать образ целиком?</summary><p>Да. Подберём костюм, рубашку, галстук и обувь под повод.</p></details>
+  <details><summary>Как узнать цену и наличие размера?</summary><p>Нажмите «Узнать цену» у нужной модели — откроется WhatsApp с готовым сообщением.</p></details>
+  <details><summary>Где вы находитесь?</summary><p>Алматы, ТРЦ Atakent Mall. Вторая точка — в ТРЦ Grand.</p></details>
+  </div>
+</div></section>
+<section id="contacts" class="alt"><div class="wrap contacts">
+  <div>
+    <div class="eyebrow">Контакты</div><h2>Приходите примерить</h2>
+    <div class="loc"><b>ТРЦ Atakent Mall</b><span>Алматы · адрес и часы работы уточнить у владельца</span></div>
+    <div class="loc"><b>ТРЦ Grand …</b><span>Вторая точка · уточнить название</span></div>
+    <div class="cta"><a class="btn" href="https://wa.me/77017144879" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    <a class="btn ghost" href="https://instagram.com/gentlemen.adam" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="suit" style="aspect-ratio:16/10;display:grid;place-items:center;color:var(--mut);font:14px system-ui,sans-serif">Здесь будет карта 2ГИС</div>
+</div></section>
+
+<footer><div class="wrap"><span>© ADAM · Алматы</span><span>Демо-макет сайта</span></div></footer>
+<a class="wa" href="https://wa.me/77017144879" target="_blank" rel="noopener">WhatsApp</a>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="jk" viewBox="0 0 120 120"><path d="M38 14L60 8l22 6 20 28-8 70H26l-8-70z" fill="currentColor" stroke="#c9a45c" stroke-opacity=".5"/><path d="M46 14l14 52 14-52-14-6z" fill="#f2efe9" fill-opacity=".9"/><path d="M60 22l5 10-5 34-5-34z" fill="#c9a45c"/></symbol>
+<symbol id="sh" viewBox="0 0 120 120"><path d="M40 14l20 8 20-8 24 18-10 18-8-6v62H34V44l-8 6L16 32z" fill="currentColor" stroke="#c9a45c" stroke-opacity=".5"/><path d="M48 16l12 20 12-20" fill="none" stroke="#999" stroke-width="2"/></symbol>
+<symbol id="sw" viewBox="0 0 120 120"><path d="M14 74c18 2 30-6 40-22l8 8c10 4 30 8 44 14 4 2 4 10 0 12H14z" fill="currentColor" stroke="#c9a45c" stroke-opacity=".6"/></symbol>
+</defs></svg>
+<a class="bar" href="https://wa.me/77017144879" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"ADAM","description":"Мужские костюмы, пиджаки, рубашки и обувь. Профессиональный подбор образа.","telephone":"+77017144879","address":{"@type":"PostalAddress","addressLocality":"Алматы","addressCountry":"KZ"},"sameAs":["https://instagram.com/gentlemen.adam"]}</script>
+<script>
+var P="77017144879";
+function wa(t){window.open("https://wa.me/"+P+"?text="+encodeURIComponent(t),"_blank")}
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  wa("Здравствуйте! Меня зовут "+document.getElementById("n").value+". Повод: "+document.getElementById("o").value+". Интересует: "+document.getElementById("w").value+".");
+});
+document.querySelectorAll("[data-q]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();wa("Здравствуйте! Хочу узнать цену и размеры: "+a.dataset.q)})});
+
+document.getElementById("bg").onclick=function(){document.querySelector(".nav ul").classList.toggle("open")};
+document.querySelectorAll(".nav ul a").forEach(function(a){a.onclick=function(){document.querySelector(".nav ul").classList.remove("open")}});
+document.querySelectorAll("#tabs .tab").forEach(function(t){t.onclick=function(){document.querySelectorAll("#tabs .tab").forEach(function(x){x.classList.remove("on")});t.classList.add("on");document.querySelectorAll(".prod").forEach(function(p){p.classList.toggle("hide",t.dataset.f!=="all"&&p.dataset.c!==t.dataset.f)})}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".reveal,.cat,.prod,.feat div").forEach(function(el){el.classList.add("reveal");io.observe(el)});
+</script>
+</body>
+</html>
