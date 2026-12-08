@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stamp Service — благоустройство и озеленение Алматы</title>
+<meta name="claude:search" content="Демо-сайт компании по благоустройству и озеленению города Алматы: услуги (озеленение, благоустройство, уборка снега, содержание территорий), тюльпаны Purple Prince, вакансии с формой в WhatsApp, заявка на расчёт, контакты.">
+<meta name="description" content="Stamp Service: благоустройство и озеленение Алматы. Озеленение, содержание территорий, уборка снега, тюльпаны Purple Prince. Вакансии.">
+<meta property="og:title" content="Stamp Service — благоустройство и озеленение Алматы">
+<meta property="og:description" content="Озеленение, благоустройство, уборка снега, тюльпаны. Алматы.">
+<style>
+:root{--g:#1f6b3a;--g2:#2f8f52;--dk:#0f2a1a;--lt:#eef6f0;--ac:#e8832a;--txt:#1b2a21;--mut:#5d6f63;--line:#d8e4db}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--txt);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ac);color:#fff;text-align:center;font-size:12px;font-weight:600;padding:8px 10px;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:20px;color:var(--g);letter-spacing:.02em}
+.logo span{color:var(--ac)}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:14px;color:var(--mut)}
+.nav ul a:hover{color:var(--g)}
+.btn{display:inline-block;font-weight:600;font-size:14px;padding:12px 24px;border-radius:8px;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer;transition:.2s;font-family:inherit}
+.btn:hover{background:var(--g2);border-color:var(--g2)}
+.btn.ghost{background:transparent;color:var(--g)}
+.btn.ghost:hover{background:var(--g);color:#fff}
+.btn.ac{background:var(--ac);border-color:var(--ac)}
+.btn.ac:hover{filter:brightness(1.08)}
+.burger{display:none;background:none;border:0;font-size:24px;cursor:pointer;color:var(--g)}
+.hero{background:linear-gradient(135deg,var(--dk),#18502d 60%,#1f6b3a);color:#fff;padding:90px 0 80px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.05)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ac);font-weight:700}
+.hero .eyebrow{color:#ffc58f}
+h1{font-size:clamp(32px,5.2vw,54px);line-height:1.12;margin:14px 0 18px;max-width:720px}
+.lead{font-size:18px;max-width:600px;color:#d5e6da}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .btn.ghost{color:#fff;border-color:#fff}
+.hero .btn.ghost:hover{background:#fff;color:var(--g)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;font-size:13px;color:#cfe3d5}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:6px 14px}
+section{padding:72px 0}
+.alt{background:var(--lt)}
+h2{font-size:clamp(26px,3.6vw,36px);margin:8px 0 12px}
+.sub{color:var(--mut);max-width:620px;margin-bottom:34px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(15,42,26,.1)}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--mut)}
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph{aspect-ratio:4/3;border-radius:14px;display:flex;align-items:flex-end;padding:16px;color:#fff;font-weight:600;font-size:15px;position:relative;overflow:hidden}
+.ph small{display:block;font-weight:400;opacity:.85;font-size:12px}
+.ph:before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 60%)}
+.ph div{position:relative}
+.tul{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tulbox{background:linear-gradient(135deg,#5b1a6e,#a0357f);border-radius:18px;color:#fff;padding:36px}
+.tulbox h3{font-size:26px;margin-bottom:8px}
+.tulbox p{color:#f0d4ea;margin-bottom:20px}
+ul.chk{list-style:none;margin:16px 0 24px}
+ul.chk li{padding:6px 0 6px 28px;position:relative}
+ul.chk li:before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps div{background:#fff;border-radius:14px;padding:22px;border:1px solid var(--line);counter-increment:s}
+.steps div:before{content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--g);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+.steps h3{font-size:16px;margin-bottom:4px}
+.steps p{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:12px}
+label{font-size:13px;color:var(--mut);display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;width:100%;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--g2);border-color:transparent}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--mut);margin-top:8px;font-size:15px}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+footer{background:var(--dk);color:#a9c1b0;padding:32px 0;font-size:13px;text-align:center}
+.reveal{opacity:0;transform:translateY(16px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){
+ .nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 20px;border-bottom:1px solid var(--line);gap:14px}
+ .nav ul.open{display:flex}
+ .burger{display:block}
+ .nav>.btn{display:none}
+ .grid4,.steps{grid-template-columns:1fr 1fr}
+ .port,.ct{grid-template-columns:1fr}
+ .tul,.two{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .hero{padding:60px 0 56px}
+}
+@media(max-width:520px){.grid4,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">ДЕМО-ВЕРСИЯ САЙТА · макет для обсуждения</div>
+<header><div class="wrap nav">
+  <a href="#" class="logo">STAMP<span>SERVICE</span></a>
+  <ul id="menu"><li><a href="#services">Услуги</a></li><li><a href="#works">Объекты</a></li><li><a href="#tulips">Тюльпаны</a></li><li><a href="#jobs">Вакансии</a></li><li><a href="#contacts">Контакты</a></li></ul>
+  <a class="btn" href="#quote">Заказать расчёт</a>
+  <button class="burger" id="bg" aria-label="Меню">☰</button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Благоустройство и озеленение · Алматы</div>
+  <h1>Зелёный и чистый город — наша ежедневная работа</h1>
+  <p class="lead">Озеленение, благоустройство и содержание территорий. Зимой убираем снег, весной высаживаем деревья и цветы.</p>
+  <div class="cta">
+    <a class="btn ac" href="#quote">Заказать расчёт</a>
+    <a class="btn ghost" href="#works">Наши объекты</a>
+  </div>
+  <div class="chips"><span>ТОО Stamp service</span><span>Алматы</span><span>Своя техника и бригады</span></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="eyebrow">Услуги</div><h2 class="reveal">Что мы делаем</h2>
+  <p class="sub">Работаем с государственными заказчиками, управляющими компаниями, ЖК и бизнесом.</p>
+  <div class="grid4 reveal">
+    <div class="card"><div class="ic">🌳</div><h3>Озеленение</h3><p>Посадка деревьев и кустарников, газоны, цветники, уход и обрезка.</p></div>
+    <div class="card"><div class="ic">🏞️</div><h3>Благоустройство</h3><p>Парки, скверы, дворы и прилегающие территории.</p></div>
+    <div class="card"><div class="ic">❄️</div><h3>Уборка снега</h3><p>Расчистка дорог, тротуаров и дворов. Работаем и ночью.</p></div>
+    <div class="card"><div class="ic">🧹</div><h3>Содержание территорий</h3><p>Регулярная уборка и обслуживание по договору.</p></div>
+  </div>
+</div></section>
+
+<section id="works" class="alt"><div class="wrap">
+  <div class="eyebrow">Портфолио</div><h2 class="reveal">Наши объекты</h2>
+  <p class="sub">Здесь будут реальные фото и видео объектов с описанием. Сейчас — примеры блоков.</p>
+  <div class="port reveal">
+    <div class="ph" style="background:linear-gradient(135deg,#6b8f4e,#2d5a2f)"><div>Озеленение улицы<small>Посадка сосен вдоль дороги</small></div></div>
+    <div class="ph" style="background:linear-gradient(135deg,#5a7f99,#27475f)"><div>Зимнее содержание<small>Уборка снега на лестницах и площадках</small></div></div>
+    <div class="ph" style="background:linear-gradient(135deg,#c28a3a,#6e4a1c)"><div>Осенняя уборка парка<small>Работа бригад на территории</small></div></div>
+    <div class="ph" style="background:linear-gradient(135deg,#3b4f8c,#161f45)"><div>Парк и подсветка<small>Благоустройство общественного пространства</small></div></div>
+    <div class="ph" style="background:linear-gradient(135deg,#8c4b3b,#4a1f16)"><div>Спецтехника<small>Парк техники для зимней уборки</small></div></div>
+    <div class="ph" style="background:linear-gradient(135deg,#4f8c7a,#1b4a3d)"><div>Цветники и клумбы<small>Сезонные посадки</small></div></div>
+  </div>
+</div></section>
+
+<section id="tulips"><div class="wrap tul">
+  <div class="tulbox reveal">
+    <h3>🌷 Тюльпаны Purple Prince</h3>
+    <p>К 8 марта и другим праздникам. Опт и розница, свежесрезанные и в горшках.</p>
+    <a class="btn ac" id="tq" href="#">Заказать в WhatsApp</a>
+  </div>
+  <div class="reveal">
+    <div class="eyebrow">Сезонное предложение</div>
+    <h2>Свежие тюльпаны напрямую</h2>
+    <ul class="chk"><li>Оптовые и розничные заказы</li><li>Подбор объёма под праздник или мероприятие</li><li>Доставка по Алматы</li></ul>
+    <p class="sub" style="margin:0">Цены и условия — по запросу. В полной версии здесь будет прайс.</p>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Как мы работаем</div><h2 class="reveal">От заявки до результата</h2>
+  <div class="steps reveal" style="margin-top:26px">
+    <div><h3>Заявка</h3><p>Опишите объект или задачу.</p></div>
+    <div><h3>Выезд и расчёт</h3><p>Осмотрим территорию, подготовим смету.</p></div>
+    <div><h3>Договор</h3><p>Фиксируем объём работ и сроки.</p></div>
+    <div><h3>Работы</h3><p>Выполняем в срок, отчёт с фото.</p></div>
+  </div>
+</div></section>
+
+<section id="jobs"><div class="wrap two">
+  <div class="reveal">
+    <div class="eyebrow">Вакансии</div><h2>Требуются сотрудники</h2>
+    <p class="sub">Набираем рабочих, садовников, водителей и операторов техники. Отправьте анкету — анкета придёт нам в WhatsApp.</p>
+    <ul class="chk"><li>Рабочие на благоустройство и озеленение</li><li>Водители и операторы спецтехники</li><li>Сезонная и постоянная работа</li></ul>
+  </div>
+  <form id="jf" class="reveal">
+    <label>Имя<input name="n" required placeholder="Как к вам обращаться"></label>
+    <label>Телефон<input name="p" required placeholder="+7 ___ ___ __ __" inputmode="tel"></label>
+    <label>Должность<select name="r"><option>Рабочий</option><option>Садовник</option><option>Водитель</option><option>Оператор техники</option><option>Другое</option></select></label>
+    <label>Опыт работы<textarea name="e" rows="2" placeholder="Коротко о себе"></textarea></label>
+    <button class="btn" type="submit">Отправить анкету</button>
+  </form>
+</div></section>
+
+<section id="quote" class="alt"><div class="wrap two">
+  <div class="reveal">
+    <div class="eyebrow">Расчёт стоимости</div><h2>Оставьте заявку</h2>
+    <p class="sub">Укажите тип работ и адрес. Свяжемся и рассчитаем стоимость.</p>
+    <div class="faq">
+      <details><summary>С кем вы работаете?</summary><p>С государственными заказчиками, управляющими компаниями, ЖК, бизнес-центрами и частными лицами.</p></details>
+      <details><summary>Работаете ли зимой?</summary><p>Да, уборка снега и содержание территорий — круглый сезон.</p></details>
+      <details><summary>Заключаете договор?</summary><p>Да, договор с фиксированным объёмом работ и сроками.</p></details>
+    </div>
+  </div>
+  <form id="qf" class="reveal">
+    <label>Имя / организация<input name="n" required></label>
+    <label>Телефон<input name="p" required inputmode="tel" placeholder="+7 ___ ___ __ __"></label>
+    <label>Тип работ<select name="t"><option>Озеленение</option><option>Благоустройство</option><option>Уборка снега</option><option>Содержание территории</option><option>Тюльпаны</option></select></label>
+    <label>Адрес объекта<input name="a" placeholder="Улица, район"></label>
+    <button class="btn ac" type="submit">Отправить в WhatsApp</button>
+  </form>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="eyebrow">Контакты</div><h2>Свяжитесь с нами</h2>
+  <div class="ct" style="margin-top:24px">
+    <div class="card"><h3>📍 Адрес</h3><p>г. Алматы, ул. Хусаинова 225</p></div>
+    <div class="card"><h3>💬 WhatsApp</h3><p><a href="https://wa.me/77017144879" target="_blank" rel="noopener" style="color:var(--g);font-weight:600">Написать нам</a></p></div>
+    <div class="card"><h3>📷 Instagram</h3><p><a href="https://instagram.com/stampservice.kz" target="_blank" rel="noopener" style="color:var(--g);font-weight:600">@stampservice.kz</a></p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© ТОО Stamp service · Алматы · Демо-макет сайта</div></footer>
+
+<script>
+(function(){
+var WA='77017144879';
+function open(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+document.getElementById('bg').onclick=function(){document.getElementById('menu').classList.toggle('open')};
+document.querySelectorAll('#menu a').forEach(function(a){a.onclick=function(){document.getElementById('menu').classList.remove('open')}});
+document.getElementById('tq').onclick=function(e){e.preventDefault();open('Здравствуйте! Интересуют тюльпаны Purple Prince.')};
+document.getElementById('jf').onsubmit=function(e){e.preventDefault();var f=e.target;
+ open('Анкета на вакансию\nИмя: '+f.n.value+'\nТелефон: '+f.p.value+'\nДолжность: '+f.r.value+'\nОпыт: '+(f.e.value||'-'))};
+document.getElementById('qf').onsubmit=function(e){e.preventDefault();var f=e.target;
+ open('Заявка на расчёт\nИмя: '+f.n.value+'\nТелефон: '+f.p.value+'\nРаботы: '+f.t.value+'\nАдрес: '+(f.a.value||'-'))};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
